@@ -7,7 +7,7 @@ After=network-online.target
 ConditionPathExists=/usr/bin/semaphore
 ConditionPathExists=/etc/semaphore/config.json
 
-[Services]
+[Service]
 ExecStart=/usr/bin/semaphore server --config /etc/semaphore/config.json
 ExecReload=/bin/kill -HUP $MAINPID
 Restart=always
