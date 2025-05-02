@@ -1,3 +1,4 @@
+```
 [Unit]
 Description=Ansible Semaphore
 Documentation=http://docs.ansible-semaphore.com/
@@ -16,3 +17,4 @@ Group=semaphore
 
 [Install]
 WantedBy=multi-user.target
+```
